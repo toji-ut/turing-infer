@@ -1,0 +1,3 @@
+# Tests run one at a time: they share one GPU, and the CPU reference needs up to 7 GB of memory.
+[env]
+RUST_TEST_THREADS = "1"

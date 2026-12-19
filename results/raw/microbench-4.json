@@ -1,0 +1,190 @@
+{
+  "arithmetic": {
+    "dp4a_tp": {
+      "giga_instr_per_s": 2846.4621469750714,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.68,
+        "samples": 6,
+        "sm_mhz": 1860.0,
+        "temp_c": 57.25
+      }
+    },
+    "fma_tp": {
+      "giga_instr_per_s": 2915.8083475336025,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 70.62,
+        "samples": 6,
+        "sm_mhz": 1905.0,
+        "temp_c": 55.44
+      }
+    }
+  },
+  "barrier": [
+    {
+      "blocks": 24,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 0.840853975
+    },
+    {
+      "blocks": 48,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 0.92913738
+    },
+    {
+      "blocks": 96,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 1.069999155
+    },
+    {
+      "blocks": 24,
+      "checked_iters": 50000,
+      "threads": 1024,
+      "us_per_barrier": 1.0797733900000002
+    }
+  ],
+  "compute_capability": [
+    7,
+    5
+  ],
+  "cooperative_launch": 1,
+  "device": "NVIDIA GeForce GTX 1660 Ti",
+  "instruction_mix_per_8_dp4a": {
+    "dp4a": {
+      "relative_time": 1.0,
+      "seconds": 0.229678977
+    },
+    "fma2": {
+      "relative_time": 1.2728806389624419,
+      "seconds": 0.292353923
+    },
+    "fma4": {
+      "relative_time": 1.4886613196644463,
+      "seconds": 0.341914209
+    },
+    "fma4_load2": {
+      "relative_time": 1.6353993426224638,
+      "seconds": 0.375616848
+    },
+    "fma8": {
+      "relative_time": 1.948560969078158,
+      "seconds": 0.44754349
+    },
+    "load1": {
+      "relative_time": 1.105990506044443,
+      "seconds": 0.254022768
+    },
+    "load2": {
+      "relative_time": 1.1590409992116952,
+      "seconds": 0.266207351
+    },
+    "load4": {
+      "relative_time": 2.010374166722277,
+      "seconds": 0.461740682
+    },
+    "shuffle1": {
+      "relative_time": 1.0634329105358216,
+      "seconds": 0.244248183
+    },
+    "shuffle2": {
+      "relative_time": 1.1235488130896718,
+      "seconds": 0.258055542
+    },
+    "shuffle4": {
+      "relative_time": 1.9742351995933871,
+      "seconds": 0.453440321
+    }
+  },
+  "interop_axpy": {
+    "elements": 1000003,
+    "mismatches": 0
+  },
+  "kernel_exec_timeout": 1,
+  "launch": [
+    {
+      "blocks": 1,
+      "graph_submit_us_whole_graph": 41.526,
+      "graph_total_us_per_kernel": 0.634285,
+      "kernels_per_batch": 400,
+      "round_trip_us": 5.034000000000001,
+      "stream_submit_us_per_kernel": 0.9014649999999998,
+      "stream_total_us_per_kernel": 1.2359875
+    },
+    {
+      "blocks": 96,
+      "graph_submit_us_whole_graph": 48.973,
+      "graph_total_us_per_kernel": 0.7449075,
+      "kernels_per_batch": 400,
+      "round_trip_us": 4.786,
+      "stream_submit_us_per_kernel": 0.9131325,
+      "stream_total_us_per_kernel": 0.988945
+    }
+  ],
+  "read_bandwidth": [
+    {
+      "blocks": 24,
+      "gb_per_s": 282.26309413912776,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.81,
+        "samples": 11,
+        "sm_mhz": 1890.0,
+        "temp_c": 51.84
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 48,
+      "gb_per_s": 282.3656646521619,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.62,
+        "samples": 9,
+        "sm_mhz": 1875.0,
+        "temp_c": 52.72
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 96,
+      "gb_per_s": 282.40085430256255,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.28,
+        "samples": 9,
+        "sm_mhz": 1815.0,
+        "temp_c": 53.22
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 192,
+      "gb_per_s": 282.4084649123984,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.43,
+        "samples": 9,
+        "sm_mhz": 1815.0,
+        "temp_c": 53.75
+      },
+      "threads": 128
+    },
+    {
+      "blocks": 24,
+      "gb_per_s": 282.457935701524,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.44,
+        "samples": 9,
+        "sm_mhz": 1815.0,
+        "temp_c": 54.28
+      },
+      "threads": 1024
+    }
+  ],
+  "sm_count": 24
+}

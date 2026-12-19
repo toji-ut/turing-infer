@@ -1,0 +1,30 @@
+# Build output
+/target/
+__pycache__/
+*.pyc
+
+# Downloaded or generated: models and test data (scripts/get_*.sh), llama.cpp and Magnitude
+/models/
+/data/
+/third_party/
+*.gguf
+*.part
+
+# Local copies of earlier states
+/snapshots/
+
+# Logs, traces and temporary files; the traces in results/profiles are kept compressed
+*.log
+/results/**/*.csv
+*.tmp
+*.bak
+*.swp
+*~
+
+# Personal settings of editors, tools and the system
+.vscode/
+.idea/
+/.claude/
+/CLAUDE.md
+.env
+.DS_Store

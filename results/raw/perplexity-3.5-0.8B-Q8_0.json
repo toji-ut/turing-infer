@@ -1,0 +1,1 @@
+{"chunks":100,"ctx":512,"model":"models/qwen35/Qwen3.5-0.8B-Q8_0.gguf","nll":2.9264481469892942,"nll_error":0.0191473313257169,"perplexity":18.66123069688075,"perplexity_error":0.35731276709881465,"scored_tokens":25500,"seconds":31.327609811,"text":"data/wikitext/wikitext-2-raw/wiki.test.raw"}

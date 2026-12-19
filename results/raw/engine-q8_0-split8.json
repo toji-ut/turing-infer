@@ -1,0 +1,1820 @@
+{
+ "date": "2026-12-16 19:09:11",
+ "kernel": "7.0.0-48-generic",
+ "summary": [
+  {
+   "model": "0.6B",
+   "depth": 0,
+   "engine": "device",
+   "n": 6,
+   "mean": 327.3613274550589,
+   "min": 326.41639731554847,
+   "max": 328.8104175977075,
+   "vs_llama": 1.307296115007164
+  },
+  {
+   "model": "0.6B",
+   "depth": 0,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 250.411,
+   "min": 240.712,
+   "max": 258.594,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "0.6B",
+   "depth": 0,
+   "engine": "logits",
+   "n": 6,
+   "mean": 320.977215214393,
+   "min": 320.28488940556514,
+   "max": 322.50840100370056,
+   "vs_llama": 1.2818015790615949
+  },
+  {
+   "model": "0.6B",
+   "depth": 512,
+   "engine": "device",
+   "n": 6,
+   "mean": 302.4822550441949,
+   "min": 301.88659950172536,
+   "max": 303.5786225123324,
+   "vs_llama": 1.2677865734330178
+  },
+  {
+   "model": "0.6B",
+   "depth": 512,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 238.59083333333334,
+   "min": 236.938,
+   "max": 241.378,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "0.6B",
+   "depth": 512,
+   "engine": "logits",
+   "n": 6,
+   "mean": 297.186872395148,
+   "min": 296.57395954683926,
+   "max": 298.0073121774807,
+   "vs_llama": 1.2455921639703174
+  },
+  {
+   "model": "0.6B",
+   "depth": 2048,
+   "engine": "device",
+   "n": 6,
+   "mean": 249.67939763688355,
+   "min": 249.31005827347983,
+   "max": 250.1720250273266,
+   "vs_llama": 1.2092163626732015
+  },
+  {
+   "model": "0.6B",
+   "depth": 2048,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 206.48033333333333,
+   "min": 204.617,
+   "max": 208.904,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "0.6B",
+   "depth": 2048,
+   "engine": "logits",
+   "n": 6,
+   "mean": 246.38725689212174,
+   "min": 245.8776914617312,
+   "max": 247.02890757944343,
+   "vs_llama": 1.1932722739960144
+  },
+  {
+   "model": "1.7B",
+   "depth": 0,
+   "engine": "device",
+   "n": 6,
+   "mean": 131.42477661971907,
+   "min": 131.31787708856606,
+   "max": 131.4759325694208,
+   "vs_llama": 1.0878618931330482
+  },
+  {
+   "model": "1.7B",
+   "depth": 0,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 120.81016666666667,
+   "min": 120.381,
+   "max": 121.32,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "1.7B",
+   "depth": 0,
+   "engine": "logits",
+   "n": 6,
+   "mean": 130.3972677242159,
+   "min": 130.31778998979453,
+   "max": 130.50190926230388,
+   "vs_llama": 1.0793567405961908
+  },
+  {
+   "model": "1.7B",
+   "depth": 512,
+   "engine": "device",
+   "n": 6,
+   "mean": 127.19173624524501,
+   "min": 127.11643564696134,
+   "max": 127.2991180434657,
+   "vs_llama": 1.0896171492659315
+  },
+  {
+   "model": "1.7B",
+   "depth": 512,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 116.73066666666666,
+   "min": 116.426,
+   "max": 117.158,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "1.7B",
+   "depth": 512,
+   "engine": "logits",
+   "n": 6,
+   "mean": 126.21606441351257,
+   "min": 126.13201028028307,
+   "max": 126.30654823846305,
+   "vs_llama": 1.0812588329845847
+  },
+  {
+   "model": "1.7B",
+   "depth": 2048,
+   "engine": "device",
+   "n": 6,
+   "mean": 116.88909164309784,
+   "min": 116.84365474070016,
+   "max": 116.94487920429037,
+   "vs_llama": 1.080204339793376
+  },
+  {
+   "model": "1.7B",
+   "depth": 2048,
+   "engine": "llama.cpp",
+   "n": 6,
+   "mean": 108.21016666666667,
+   "min": 107.88,
+   "max": 108.615,
+   "vs_llama": 1.0
+  },
+  {
+   "model": "1.7B",
+   "depth": 2048,
+   "engine": "logits",
+   "n": 6,
+   "mean": 116.08217329994012,
+   "min": 116.0195220393784,
+   "max": 116.1689963719052,
+   "vs_llama": 1.0727473847953917
+  }
+ ],
+ "runs": [
+  {
+   "round": 0,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1755.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.75,
+    "temperature.gpu": 57.47,
+    "memory.used": 1257.0,
+    "utilization.gpu": 91.0,
+    "memory.used.peak": 1257.0,
+    "busy_samples": 31
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-16T23:57:16Z",
+     "avg_ns": 502776441,
+     "stddev_ns": 11019492,
+     "avg_ts": 254.647474,
+     "stddev_ts": 5.58118,
+     "samples_ns": [
+      510568399,
+      494984483
+     ],
+     "samples_ts": [
+      250.701,
+      258.594
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-16T23:57:17Z",
+     "avg_ns": 531335137,
+     "stddev_ns": 1480888,
+     "avg_ts": 240.903506,
+     "stddev_ts": 0.671424,
+     "samples_ns": [
+      530287991,
+      532382283
+     ],
+     "samples_ts": [
+      241.378,
+      240.429
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-16T23:57:18Z",
+     "avg_ns": 613404493,
+     "stddev_ns": 967251,
+     "avg_ts": 208.671701,
+     "stddev_ts": 0.329045,
+     "samples_ns": [
+      614088443,
+      612720543
+     ],
+     "samples_ts": [
+      208.439,
+      208.904
+     ]
+    }
+   ]
+  },
+  {
+   "round": 0,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1755.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.81,
+    "temperature.gpu": 66.59,
+    "memory.used": 945.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 945.0,
+    "busy_samples": 539
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      322.50840100370056,
+      320.6780296003609
+     ],
+     "stddev": 1.294268031391407,
+     "tokens_per_s": 321.5932153020307,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      328.8104175977075,
+      327.79758335329143
+     ],
+     "stddev": 0.7161819624445558,
+     "tokens_per_s": 328.3040004754995,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      298.0073121774807,
+      297.86267820783706
+     ],
+     "stddev": 0.10227166072493381,
+     "tokens_per_s": 297.9349951926589,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      303.3534642405123,
+      303.5786225123324
+     ],
+     "stddev": 0.15921094084422108,
+     "tokens_per_s": 303.46604337642236,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      247.02890757944343,
+      246.95477176930046
+     ],
+     "stddev": 0.05242193408084725,
+     "tokens_per_s": 246.99183967437193,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      250.1720250273266,
+      250.15100277338703
+     ],
+     "stddev": 0.01486497831650068,
+     "tokens_per_s": 250.16151390035682,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    }
+   ]
+  },
+  {
+   "round": 0,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1635.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.72,
+    "temperature.gpu": 67.09,
+    "memory.used": 2235.0,
+    "utilization.gpu": 99.0,
+    "memory.used.peak": 2405.0,
+    "busy_samples": 66
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-16T23:58:33Z",
+     "avg_ns": 1055129553,
+     "stddev_ns": 104593,
+     "avg_ts": 121.312118,
+     "stddev_ts": 0.010804,
+     "samples_ns": [
+      1055063110,
+      1055195997
+     ],
+     "samples_ts": [
+      121.32,
+      121.304
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-16T23:58:35Z",
+     "avg_ns": 1093110163,
+     "stddev_ns": 805274,
+     "avg_ts": 117.097104,
+     "stddev_ts": 0.086118,
+     "samples_ns": [
+      1093678618,
+      1092541709
+     ],
+     "samples_ts": [
+      117.036,
+      117.158
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-16T23:58:38Z",
+     "avg_ns": 1178955630,
+     "stddev_ns": 689861,
+     "avg_ts": 108.570686,
+     "stddev_ts": 0.063372,
+     "samples_ns": [
+      1179442226,
+      1178469035
+     ],
+     "samples_ts": [
+      108.526,
+      108.615
+     ]
+    }
+   ]
+  },
+  {
+   "round": 0,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1725.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.83,
+    "temperature.gpu": 70.97,
+    "memory.used": 2097.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 2097.0,
+    "busy_samples": 1222
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      130.47626559615293,
+      130.50190926230388
+     ],
+     "stddev": 0.018132810229824475,
+     "tokens_per_s": 130.4890874292284,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      131.4759325694208,
+      131.46192652371496
+     ],
+     "stddev": 0.0099037698961989,
+     "tokens_per_s": 131.4689295465679,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      126.30654823846305,
+      126.29907840223588
+     ],
+     "stddev": 0.005281971850587128,
+     "tokens_per_s": 126.30281332034946,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      127.2991180434657,
+      127.26409739305024
+     ],
+     "stddev": 0.024763339390336182,
+     "tokens_per_s": 127.28160771825796,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.1689963719052,
+      116.16427449651823
+     ],
+     "stddev": 0.0033388701060393148,
+     "tokens_per_s": 116.16663543421171,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.94487920429037,
+      116.92305076716562
+     ],
+     "stddev": 0.015435035913617359,
+     "tokens_per_s": 116.933964985728,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1710.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.5,
+    "temperature.gpu": 69.34,
+    "memory.used": 1087.0,
+    "utilization.gpu": 95.0,
+    "memory.used.peak": 1257.0,
+    "busy_samples": 35
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-17T00:01:15Z",
+     "avg_ns": 516867733,
+     "stddev_ns": 21054650,
+     "avg_ts": 247.851196,
+     "stddev_ts": 10.096227,
+     "samples_ns": [
+      531755602,
+      501979865
+     ],
+     "samples_ts": [
+      240.712,
+      254.99
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-17T00:01:16Z",
+     "avg_ns": 538302400,
+     "stddev_ns": 208146,
+     "avg_ts": 237.784578,
+     "stddev_ts": 0.090795,
+     "samples_ns": [
+      538157059,
+      538447742
+     ],
+     "samples_ts": [
+      237.849,
+      237.72
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-17T00:01:17Z",
+     "avg_ns": 621891311,
+     "stddev_ns": 846513,
+     "avg_ts": 205.823937,
+     "stddev_ts": 0.279923,
+     "samples_ns": [
+      622489367,
+      621293256
+     ],
+     "samples_ts": [
+      205.626,
+      206.022
+     ]
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1740.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.76,
+    "temperature.gpu": 71.25,
+    "memory.used": 945.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 945.0,
+    "busy_samples": 543
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      320.92424014924364,
+      320.65938070267185
+     ],
+     "stddev": 0.18728391073222922,
+     "tokens_per_s": 320.79181042595775,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      327.39990409126744,
+      326.51535848020444
+     ],
+     "stddev": 0.6254681998514484,
+     "tokens_per_s": 326.95763128573594,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      297.0957762160417,
+      296.95081094030166
+     ],
+     "stddev": 0.10250592951236606,
+     "tokens_per_s": 297.02329357817166,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      302.1338809610637,
+      302.0112488666998
+     ],
+     "stddev": 0.08671398551581797,
+     "tokens_per_s": 302.07256491388176,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      246.20068299300846,
+      246.36944879636187
+     ],
+     "stddev": 0.11933544398359101,
+     "tokens_per_s": 246.28506589468515,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      249.66721213621082,
+      249.37783299184838
+     ],
+     "stddev": 0.20462195531264382,
+     "tokens_per_s": 249.5225225640296,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1620.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.63,
+    "temperature.gpu": 69.56,
+    "memory.used": 2235.0,
+    "utilization.gpu": 98.0,
+    "memory.used.peak": 2405.0,
+    "busy_samples": 65
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-17T00:02:31Z",
+     "avg_ns": 1061213845,
+     "stddev_ns": 886062,
+     "avg_ts": 120.616637,
+     "stddev_ts": 0.100709,
+     "samples_ns": [
+      1061840386,
+      1060587304
+     ],
+     "samples_ts": [
+      120.545,
+      120.688
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-17T00:02:34Z",
+     "avg_ns": 1097608070,
+     "stddev_ns": 851087,
+     "avg_ts": 116.617253,
+     "stddev_ts": 0.090425,
+     "samples_ns": [
+      1098209880,
+      1097006260
+     ],
+     "samples_ts": [
+      116.553,
+      116.681
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-17T00:02:36Z",
+     "avg_ns": 1183913671,
+     "stddev_ns": 742747,
+     "avg_ts": 108.116012,
+     "stddev_ts": 0.067828,
+     "samples_ns": [
+      1184438873,
+      1183388469
+     ],
+     "samples_ts": [
+      108.068,
+      108.164
+     ]
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1710.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.78,
+    "temperature.gpu": 73.06,
+    "memory.used": 2097.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 2097.0,
+    "busy_samples": 1221
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      130.36404001329475,
+      130.3981019415279
+     ],
+     "stddev": 0.02408542043394503,
+     "tokens_per_s": 130.38107097741133,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      131.4357533304431,
+      131.4433867823802
+     ],
+     "stddev": 0.0053976656285821475,
+     "tokens_per_s": 131.43957005641164,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      126.22159814232022,
+      126.18763849666344
+     ],
+     "stddev": 0.02401309573060072,
+     "tokens_per_s": 126.20461831949183,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      127.18389275615692,
+      127.1581098063804
+     ],
+     "stddev": 0.018231298625974546,
+     "tokens_per_s": 127.17100128126866,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.05296773863223,
+      116.04041696425895
+     ],
+     "stddev": 0.008874737668489417,
+     "tokens_per_s": 116.04669235144559,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.884299387912,
+      116.86706952620276
+     ],
+     "stddev": 0.01218335205350966,
+     "tokens_per_s": 116.87568445705737,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1710.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.76,
+    "temperature.gpu": 71.34,
+    "memory.used": 1257.0,
+    "utilization.gpu": 95.0,
+    "memory.used.peak": 1257.0,
+    "busy_samples": 33
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-17T00:05:13Z",
+     "avg_ns": 514890029,
+     "stddev_ns": 17118992,
+     "avg_ts": 248.734252,
+     "stddev_ts": 8.269882,
+     "samples_ns": [
+      526994985,
+      502785073
+     ],
+     "samples_ts": [
+      242.887,
+      254.582
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-17T00:05:14Z",
+     "avg_ns": 539892475,
+     "stddev_ns": 472665,
+     "avg_ts": 237.084336,
+     "stddev_ts": 0.207563,
+     "samples_ns": [
+      539558250,
+      540226700
+     ],
+     "samples_ts": [
+      237.231,
+      236.938
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-0.6B-Q8_0.gguf",
+     "model_type": "qwen3 0.6B Q8_0",
+     "model_size": 633495552,
+     "model_n_params": 596049920,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-17T00:05:15Z",
+     "avg_ns": 624558600,
+     "stddev_ns": 1415299,
+     "avg_ts": 204.945266,
+     "stddev_ts": 0.464422,
+     "samples_ns": [
+      625559368,
+      623557832
+     ],
+     "samples_ts": [
+      204.617,
+      205.274
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1725.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.785,
+    "temperature.gpu": 73.0,
+    "memory.used": 945.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 945.0,
+    "busy_samples": 542
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      320.8083504248159,
+      320.28488940556514
+     ],
+     "stddev": 0.37014283639903445,
+     "tokens_per_s": 320.5466199151905,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      327.2283038923344,
+      326.41639731554847
+     ],
+     "stddev": 0.5741046461352872,
+     "tokens_per_s": 326.82235060394146,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      296.6306972823875,
+      296.57395954683926
+     ],
+     "stddev": 0.04011963755530891,
+     "tokens_per_s": 296.60232841461334,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      301.88659950172536,
+      301.92971418283577
+     ],
+     "stddev": 0.03048668338186642,
+     "tokens_per_s": 301.90815684228056,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      245.892038752885,
+      245.8776914617312
+     ],
+     "stddev": 0.010145066866507596,
+     "tokens_per_s": 245.8848651073081,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-0.6B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      249.39825461904854,
+      249.31005827347983
+     ],
+     "stddev": 0.06236423402751294,
+     "tokens_per_s": 249.3541564462642,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 944
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "engine": "llama.cpp",
+   "gpu": {
+    "clocks.sm": 1605.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.60499999999999,
+    "temperature.gpu": 71.31,
+    "memory.used": 2405.0,
+    "utilization.gpu": 98.0,
+    "memory.used.peak": 2405.0,
+    "busy_samples": 64
+   },
+   "records": [
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 0,
+     "test_time": "2026-12-17T00:06:30Z",
+     "avg_ns": 1062224128,
+     "stddev_ns": 1503631,
+     "avg_ts": 120.501996,
+     "stddev_ts": 0.170496,
+     "samples_ns": [
+      1063286857,
+      1061161400
+     ],
+     "samples_ts": [
+      120.381,
+      120.623
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 512,
+     "test_time": "2026-12-17T00:06:32Z",
+     "avg_ns": 1098921422,
+     "stddev_ns": 694389,
+     "avg_ts": 116.477869,
+     "stddev_ts": 0.073432,
+     "samples_ns": [
+      1099411310,
+      1098431535
+     ],
+     "samples_ts": [
+      116.426,
+      116.53
+     ]
+    },
+    {
+     "build_commit": "unknown",
+     "build_number": 0,
+     "cpu_info": "Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz",
+     "gpu_info": "NVIDIA GeForce GTX 1660 Ti",
+     "backends": "CUDA",
+     "model_filename": "models/Qwen3-1.7B-Q8_0.gguf",
+     "model_type": "qwen3 1.7B Q8_0",
+     "model_size": 1828474880,
+     "model_n_params": 1720574976,
+     "n_batch": 2048,
+     "n_ubatch": 512,
+     "n_threads": 6,
+     "cpu_mask": "0x0",
+     "cpu_strict": false,
+     "poll": 50,
+     "type_k": "f16",
+     "type_v": "f16",
+     "n_gpu_layers": 99,
+     "n_cpu_moe": 0,
+     "split_mode": "layer",
+     "main_gpu": 0,
+     "no_kv_offload": false,
+     "flash_attn": 1,
+     "devices": "auto",
+     "tensor_split": "0.00",
+     "tensor_buft_overrides": "none",
+     "load_mode": "auto",
+     "lazy_mode": "auto",
+     "embeddings": false,
+     "no_op_offload": 0,
+     "no_host": false,
+     "repack": true,
+     "fit_target": 0,
+     "fit_min_ctx": 0,
+     "n_prompt": 0,
+     "n_gen": 128,
+     "n_depth": 2048,
+     "test_time": "2026-12-17T00:06:35Z",
+     "avg_ns": 1185801357,
+     "stddev_ns": 989370,
+     "avg_ts": 107.943918,
+     "stddev_ts": 0.089954,
+     "samples_ns": [
+      1186500100,
+      1185102615
+     ],
+     "samples_ts": [
+      107.88,
+      108.008
+     ]
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "engine": "turing-infer",
+   "gpu": {
+    "clocks.sm": 1710.0,
+    "clocks.mem": 6000.0,
+    "power.draw": 79.79,
+    "temperature.gpu": 73.25,
+    "memory.used": 2097.0,
+    "utilization.gpu": 100.0,
+    "memory.used.peak": 2097.0,
+    "busy_samples": 1221
+   },
+   "records": [
+    {
+     "depth": 0,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      130.31778998979453,
+      130.3254995422215
+     ],
+     "stddev": 0.005451476801026299,
+     "tokens_per_s": 130.32164476600803,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 0,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      131.41378342378937,
+      131.31787708856606
+     ],
+     "stddev": 0.06781601999514884,
+     "tokens_per_s": 131.36583025617773,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      126.14951292110976,
+      126.13201028028307
+     ],
+     "stddev": 0.012376236017226162,
+     "tokens_per_s": 126.14076160069641,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 512,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      127.12876382545544,
+      127.11643564696134
+     ],
+     "stddev": 0.008717338612857256,
+     "tokens_per_s": 127.12259973620839,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "logits",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.04686218894773,
+      116.0195220393784
+     ],
+     "stddev": 0.019332405159125165,
+     "tokens_per_s": 116.03319211416306,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    },
+    {
+     "depth": 2048,
+     "mode": "device",
+     "model": "models/Qwen3-1.7B-Q8_0.gguf",
+     "n_gen": 128,
+     "samples": [
+      116.87159623231612,
+      116.84365474070016
+     ],
+     "stddev": 0.01975761819811406,
+     "tokens_per_s": 116.85762548650814,
+     "tuning": "Tuning { max_splits: 8, split_size: 32 }",
+     "vram_used_mib": 2096
+    }
+   ]
+  }
+ ]
+}

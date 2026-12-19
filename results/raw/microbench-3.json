@@ -1,0 +1,144 @@
+{
+  "arithmetic": {
+    "dp4a_tp": {
+      "giga_instr_per_s": 2822.3909085386604,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.44,
+        "samples": 5,
+        "sm_mhz": 1845.0,
+        "temp_c": 61.25
+      }
+    },
+    "fma_tp": {
+      "giga_instr_per_s": 2893.185777174916,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 70.07,
+        "samples": 6,
+        "sm_mhz": 1890.0,
+        "temp_c": 59.59
+      }
+    }
+  },
+  "barrier": [
+    {
+      "blocks": 24,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 0.8820488949999999
+    },
+    {
+      "blocks": 48,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 0.9833829249999999
+    },
+    {
+      "blocks": 96,
+      "checked_iters": 50000,
+      "threads": 256,
+      "us_per_barrier": 1.107073805
+    },
+    {
+      "blocks": 24,
+      "checked_iters": 50000,
+      "threads": 1024,
+      "us_per_barrier": 1.1182028300000002
+    }
+  ],
+  "compute_capability": [
+    7,
+    5
+  ],
+  "cooperative_launch": 1,
+  "device": "NVIDIA GeForce GTX 1660 Ti",
+  "interop_axpy": {
+    "elements": 1000003,
+    "mismatches": 0
+  },
+  "kernel_exec_timeout": 1,
+  "launch": [
+    {
+      "blocks": 1,
+      "graph_submit_us_whole_graph": 40.492,
+      "graph_total_us_per_kernel": 0.6395325000000001,
+      "kernels_per_batch": 400,
+      "round_trip_us": 5.010000000000001,
+      "stream_submit_us_per_kernel": 0.872955,
+      "stream_total_us_per_kernel": 1.1984175000000001
+    },
+    {
+      "blocks": 96,
+      "graph_submit_us_whole_graph": 40.797000000000004,
+      "graph_total_us_per_kernel": 0.7493000000000001,
+      "kernels_per_batch": 400,
+      "round_trip_us": 4.725,
+      "stream_submit_us_per_kernel": 0.87601,
+      "stream_total_us_per_kernel": 1.0291225
+    }
+  ],
+  "read_bandwidth": [
+    {
+      "blocks": 24,
+      "gb_per_s": 282.2103774217407,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.24,
+        "samples": 10,
+        "sm_mhz": 1875.0,
+        "temp_c": 56.59
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 48,
+      "gb_per_s": 282.4223521378233,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 82.1,
+        "samples": 9,
+        "sm_mhz": 1860.0,
+        "temp_c": 57.41
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 96,
+      "gb_per_s": 282.4445529140931,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.67,
+        "samples": 9,
+        "sm_mhz": 1800.0,
+        "temp_c": 57.66
+      },
+      "threads": 256
+    },
+    {
+      "blocks": 192,
+      "gb_per_s": 282.4443522655389,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.79,
+        "samples": 9,
+        "sm_mhz": 1800.0,
+        "temp_c": 58.28
+      },
+      "threads": 128
+    },
+    {
+      "blocks": 24,
+      "gb_per_s": 282.4472639269502,
+      "gpu": {
+        "mem_mhz": 6000.0,
+        "power_w": 81.79,
+        "samples": 9,
+        "sm_mhz": 1800.0,
+        "temp_c": 58.78
+      },
+      "threads": 1024
+    }
+  ],
+  "sm_count": 24
+}

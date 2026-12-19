@@ -1,0 +1,16 @@
+[package]
+name = "turing-infer"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+description = "LLM inference engine for NVIDIA GPUs without tensor cores"
+default-run = "turing-infer"
+
+[dependencies]
+# `nvrtc` is needed only for the `Ptx` type that `load_module` takes; kernels are compiled offline.
+cudarc = { version = "=0.19.10", default-features = false, features = ["std", "driver", "nvrtc", "cuda-12040", "dynamic-linking"] }
+serde_json = "1"
+memmap2 = "0.9.12"
+rayon = "1.12.0"
+half = "2.7.1"
+fancy-regex = "0.21.0"

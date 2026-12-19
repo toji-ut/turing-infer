@@ -1,0 +1,20 @@
+Hello, world! It's we'll they'VE I'm don't DON'T  double  spaces   three
+	tabs		and
+CRLF
+
+
+
+newlines   
+  indented
+    code = {"a": [1, 23, 456.789e-10]};
+
+1234567890 ①②③ ½ ٣٤٥ Ⅷ  x²+y³≤∞ 
+Füße naïve café café Ångström Ångstrom ﬁne ｆｕｌｌ
+Привет, мир! Γειά σου Κόσμε. שלום עולם مرحبا بالعالم नमस्ते दुनिया
+你好，世界！今天天气很好。日本語のテキスト、カタカナ。한국어 텍스트입니다.
+😀👨‍👩‍👧‍👦🇩🇪👍🏽 ​zero​width  nbsp 　ideographic line paranel
+<think>
+plan</think> <tool_call>{}</tool_call> <|im_end|> <|im_start|>user <|endoftext|> <|not_special|> [PAD151669]
+https://example.com/a?b=c&d=%20#frag user@example.com $$\int_0^1 x\,dx$$ --flag=value /* c */ // c++ #!/bin/sh
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa ---------------- ================ ........ !!!!????
+ control[0m end   

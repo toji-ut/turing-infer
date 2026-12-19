@@ -1,0 +1,12 @@
+0.00.339.149 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.01.442.017 I cmn          init: llama threadpool init, n_threads = 6
+0.01.673.702 I 
+0.01.673.768 I system_info: n_threads = 6 (n_threads_batch = 6) / 12 | CUDA : ARCHS = 610,800 | FORCE_MMQ = 1 | USE_GRAPHS = 1 | FA_QUANTS = q4_0-q4_0,q8_0-q8_0,f16-f16,bf16-bf16,f8_e4m3-f8_e4m3 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.01.673.831 I perplexity: saving all logits to data/wikitext/qwen3-0.6b-f32.logits
+0.01.673.835 I perplexity: tokenizing the input ..
+0.01.948.401 I perplexity: tokenization took 274.56 ms
+0.01.948.502 I perplexity: calculating perplexity over 60 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.02.976.814 I perplexity: 0.98 seconds per pass - ETA 0.23 minutes
+[1]12.9221,[2]18.1247,[3]18.2484,[4]19.2367,[5]19.5111,[6]19.9144,[7]20.0962,[8]21.6728,[9]23.0016,[10]23.7789,[11]24.1880,[12]24.4391,[13]25.2533,[14]24.8926,[15]24.5720,[16]25.1950,[17]23.3494,[18]23.8111,[19]23.5023,[20]23.6768,[21]23.1284,[22]23.0889,[23]22.0918,[24]20.8822,[25]20.4438,[26]19.9625,[27]19.2761,[28]18.8633,[29]19.0514,[30]19.0646,[31]18.8208,[32]18.8940,[33]18.5327,[34]18.7037,[35]18.8483,[36]19.1656,[37]19.5639,[38]19.7116,[39]19.5236,[40]19.6358,[41]19.6115,[42]19.4760,[43]19.6661,[44]19.7152,[45]19.7955,[46]19.7448,[47]20.1642,[48]20.3915,[49]20.2518,[50]20.4546,[51]20.5092,[52]20.5449,[53]20.6179,[54]20.7731,[55]20.7393,[56]20.8708,[57]20.7979,[58]20.8642,[59]21.0026,[60]21.1190,
+0.18.047.766 I Final estimate: PPL = 21.1190 +/- 0.56457
+
