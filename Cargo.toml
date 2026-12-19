@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.100"
 description = "LLM inference engine for NVIDIA GPUs without tensor cores"
+license = "MIT"
 default-run = "turing-infer"
 
 [dependencies]

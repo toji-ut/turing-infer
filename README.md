@@ -108,3 +108,7 @@ The techniques used here are known. This project contributes an implementation f
 - [Gated DeltaNet](https://arxiv.org/abs/2412.06464): the recurrent layers of Qwen3.5
 - Models by [Qwen](https://huggingface.co/Qwen), partly from files by [Unsloth](https://huggingface.co/unsloth); test data from [WikiText-2](https://arxiv.org/abs/1609.07843) and [GSM8K](https://arxiv.org/abs/2110.14168)
 - [cudarc](https://github.com/chelsea0x3b/cudarc) for calling CUDA from Rust, and the other crates in `Cargo.toml`
+
+## License
+
+[MIT](LICENSE). The models have their own licenses.
