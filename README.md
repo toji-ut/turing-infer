@@ -9,6 +9,10 @@ An LLM inference engine in Rust and CUDA for NVIDIA GPUs without tensor cores, s
 - Speculative decoding: a small extra layer of Qwen3.5 guesses the next few tokens, and the model checks them all in one pass. Right guesses are kept, wrong ones are thrown away
 - GPU layers are checked against a simple CPU implementation, and that against llama.cpp
 
+## Why I built this
+
+My GPU is pretty old, and llama.cpp was running models too slowly on it. So I figured I'd try building my own inference engine that's faster and made for exactly what I need.
+
 ## Results
 
 Tested on a GTX 1660 Ti Mobile with 6 GB of VRAM and 14 GiB of usable RAM, under Linux with CUDA 12.4.
